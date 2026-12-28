@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-FITNEX is a modern, responsive fitness website developed to showcase fitness facilities, services, trainers, testimonials, and fitness-related information.
+FITNEX is a modern and responsive fitness website developed to showcase fitness facilities, services, trainers, testimonials, and other fitness-related information.
 
 The website is designed to provide a user-friendly experience across desktop, tablet, and mobile devices.
 
@@ -17,58 +17,64 @@ The website is designed to provide a user-friendly experience across desktop, ta
 
 ## 3. Installation Instructions
 
-Clone the repository:
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Sujitha122/fitnex-fitness-website.git
 ```
 
-Navigate to the project directory:
+### Navigate to the Project Directory
 
 ```bash
 cd fitnex-fitness-website
 ```
 
-Install dependencies:
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-## 4. Development Command
+## 4. Development
 
-Start the development server:
+To start the development server, run:
 
 ```bash
 npm run dev
 ```
 
-Open http://localhost:3000 in your browser.
+Open the following URL in your browser:
 
-## 5. Build Command
+```text
+http://localhost:3000
+```
 
-Create an optimized production build:
+## 5. Production Build
+
+To create an optimized production build, run:
 
 ```bash
 npm run build
 ```
 
-Start the production server:
+To start the production server, run:
 
 ```bash
 npm run start
 ```
 
-## 6. Deployment Instructions
+## 6. Deployment
 
 The project is deployed using Vercel.
 
-1. Push the source code to GitHub.
+### Deployment Steps
+
+1. Push the project source code to GitHub.
 2. Sign in to Vercel.
 3. Import the GitHub repository.
-4. Select Next.js as the framework.
-5. Configure environment variables if required.
-6. Click Deploy.
+4. Configure the project using the Next.js framework.
+5. Add environment variables if required by the project.
+6. Deploy the application.
 
 ### Live Website
 
@@ -78,47 +84,49 @@ https://fitnex-fitness-website-one.vercel.app/
 
 ### Production Dependencies
 
-- framer-motion – Animations and transitions.
-- lucide-react – Icons.
-- next – Next.js framework.
-- react – UI library.
-- react-dom – React DOM rendering.
+- **next** – Next.js framework for building the application.
+- **react** – Library for building user interfaces.
+- **react-dom** – React rendering library.
+- **framer-motion** – Animations and transitions.
+- **lucide-react** – Icon library.
 
 ### Development Dependencies
 
-- @types/node
-- @types/react
-- @types/react-dom
-- autoprefixer
-- postcss
-- tailwindcss
-- typescript
+- **@types/node** – TypeScript definitions for Node.js.
+- **@types/react** – TypeScript definitions for React.
+- **@types/react-dom** – TypeScript definitions for React DOM.
+- **autoprefixer** – Adds vendor prefixes to CSS.
+- **postcss** – CSS transformation tool.
+- **tailwindcss** – Utility-first CSS framework.
+- **typescript** – TypeScript language support.
 
 ## 8. Assumptions
 
 - The website is intended to showcase fitness-related services and information.
-- Users can access the website using modern web browsers.
-- The website should support desktop, tablet, and mobile screen sizes.
-- Internet access is required to access the deployed website.
+- Users can access the website through modern web browsers.
+- The website is designed to support desktop, tablet, and mobile screen sizes.
+- An internet connection is required to access the deployed website and any externally hosted resources.
 
 ## 9. Known Limitations
 
-- The website functionality is limited to the features implemented in the current project.
-- External API integrations and backend functionality are subject to their actual implementation.
-- Internet connectivity is required to access the deployed website.
+- Website functionality is limited to the features implemented in the current project.
+- Backend services and external API integrations are available only if implemented in the project.
+- Website availability may depend on internet connectivity and the hosting platform.
 
 ## 10. Environment Configuration
 
-Refer to ENVIRONMENT.md for environment configuration details.
+Refer to [ENVIRONMENT.md](ENVIRONMENT.md) for environment configuration details.
 
 ## 11. API Documentation
 
-Refer to API_DOCUMENTATION.md for API details.
+Refer to [API_DOCUMENTATION.md](API_DOCUMENTATION.md) for API documentation and implementation details.
 
 ## 12. Repository
+
+GitHub Repository:
 
 https://github.com/Sujitha122/fitnex-fitness-website
 
 ## 13. License
 
-This project was developed as part of a website development assignment.
+This project was developed as part of a website development assignment. No separate open-source license is provided.

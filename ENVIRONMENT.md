@@ -1,29 +1,77 @@
-## Project Name
-FITNEX – Fitness Website
+# FITNEX – Environment Configuration
 
-## Environment Setup
+## 1. Project Overview
 
-The project uses Next.js 15.1.9 and React 19.
+FITNEX is a responsive fitness website developed using Next.js 15.1.9, React 19, and TypeScript.
 
-### Required Environment Variables
+This document explains the environment setup required to run and deploy the project.
 
-The package.json does not specify any environment variables.
+## 2. Required Environment Variables
 
-If the application source code does not use external API keys or environment variables, no additional environment configuration is required.
+The project's `package.json` does not specify any environment variables.
 
-### Local Development
+However, environment variable requirements depend on the application source code.
 
-1. Clone the repository.
-2. Install dependencies using `npm install`.
-3. Run the development server using `npm run dev`.
-4. Open http://localhost:3000.
+If the application does not use external API keys, service credentials, or environment variables, no additional environment configuration is required.
 
-### Vercel Configuration
+## 3. Local Development Setup
 
-The project is deployed through Vercel.
+Follow these steps to run the project locally:
 
-If environment variables are required by the application, add them under:
+### Step 1: Clone the Repository
 
-Vercel Dashboard → Project → Settings → Environment Variables.
+```bash
+git clone https://github.com/Sujitha122/fitnex-fitness-website.git
+```
 
-**Security Note:** Never upload secret API keys, passwords, or private credentials to GitHub.
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd fitnex-fitness-website
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Start the Development Server
+
+```bash
+npm run dev
+```
+
+### Step 5: Open the Website
+
+Open the following URL in your browser:
+
+```text
+http://localhost:3000
+```
+
+## 4. Vercel Configuration
+
+The project is deployed using Vercel.
+
+If the application requires environment variables:
+
+1. Open the Vercel Dashboard.
+2. Select the FITNEX project.
+3. Navigate to Settings.
+4. Open Environment Variables.
+5. Add the required variable names and values.
+6. Redeploy the application if necessary.
+
+## 5. Security Notes
+
+- Never upload secret API keys, passwords, or private credentials to GitHub.
+- Store sensitive configuration values as environment variables.
+- Do not expose private credentials in frontend code.
+- Use `.gitignore` to prevent sensitive local configuration files from being committed.
+
+## 6. Additional Notes
+
+Environment variable requirements should be confirmed by reviewing the application source code.
+
+If no environment variables are used by the application, no additional environment setup is necessary.
